@@ -29,8 +29,18 @@ h1{
     font-size: 18px;
     transition: all 0.3 ease;
 }
-img{
+.img{
     display: block;
     margin: 0 auto;
     width: 300px;
+}
+.contenerdor{
+ width: 80%;
+ height: 100vh;
+ margin: 0 auto;
+ padding: 20px;
+ background-color: rgb(255, 255, 255);
+ text-align: center;
+ border-radius: 5px;   
+ box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.5);
 }
